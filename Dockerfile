@@ -19,7 +19,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/html2tx
 
 
 # ---- Stage 2: Final Image ----
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 # lynx is a runtime dependency: it does the actual HTML to text rendering.
 # The service runs as an unprivileged user.
